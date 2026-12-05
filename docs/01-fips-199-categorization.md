@@ -23,7 +23,6 @@
 ## Overall System Categorization
 - **Overall FIPS 199 Impact Level:** **HIGH**
 - **Regulatory & Framework Alignment:** Aligned with **FIPS 199**, **NIST SP 800-60**, **NIST SP 800-37 (RMF)**, **NIST SP 800-53 Rev. 5**, **HIPAA**, **42 CFR Part 2**, and state telehealth security requirements
-```[cite: 1, 4, 9]
 
 4. Click **Commit changes...** (top right) and click **Commit changes** in the pop-up window.
 
